@@ -254,7 +254,7 @@
       "nome": "Spirit Breaker",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
       "partidas": 55,
-      "percentual": 11.0
+      "percentual": 11
     },
     {
       "id": 6,
@@ -275,7 +275,7 @@
       "nome": "Crystal Maiden",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
       "partidas": 40,
-      "percentual": 8.0
+      "percentual": 8
     }
   ],
   "companheiros": [
