@@ -7,16 +7,16 @@
   "contaCriada": 1377006144,
   "criadaEm": "20/08/2013",
   "status": {
-    "estado": "offline",
-    "jogo": null,
-    "jogoId": null
+    "estado": "jogando",
+    "jogo": "Dota 2",
+    "jogoId": 570
   },
   "totalAnalisadas": 500,
   "primeiraData": 1790374282,
   "ultimaData": 1798774015,
   "heroisDiferentes": 38,
   "companheirosDiferentes": 442,
-  "adversariosDiferentes": 855,
+  "adversariosDiferentes": 854,
   "classificadas": 0,
   "naoClassificadas": 500,
   "iluminados": 287,
