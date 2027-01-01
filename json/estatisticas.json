@@ -7,20 +7,20 @@
   "contaCriada": 1377006144,
   "criadaEm": "20/08/2013",
   "status": {
-    "estado": "online",
-    "jogo": null,
-    "jogoId": null
+    "estado": "jogando",
+    "jogo": "Dota 2",
+    "jogoId": 570
   },
   "totalAnalisadas": 500,
-  "primeiraData": 1790215889,
-  "ultimaData": 1798686571,
+  "primeiraData": 1790356047,
+  "ultimaData": 1798759455,
   "heroisDiferentes": 38,
-  "companheirosDiferentes": 447,
-  "adversariosDiferentes": 858,
+  "companheirosDiferentes": 444,
+  "adversariosDiferentes": 856,
   "classificadas": 0,
   "naoClassificadas": 500,
-  "iluminados": 285,
-  "temidos": 215,
+  "iluminados": 284,
+  "temidos": 216,
   "partidasPorDia": 6.4,
   "diaMaisJogado": {
     "dia": "sábado",
@@ -37,15 +37,15 @@
     },
     {
       "dia": "quarta",
-      "partidas": 72
+      "partidas": 71
     },
     {
       "dia": "quinta",
-      "partidas": 59
+      "partidas": 65
     },
     {
       "dia": "sexta",
-      "partidas": 69
+      "partidas": 64
     },
     {
       "dia": "sábado",
@@ -73,6 +73,54 @@
     "partidas": 4
   },
   "ultimas": [
+    {
+      "id": 71,
+      "nome": "Spirit Breaker",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
+      "data": 1798759455,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
+    {
+      "id": 75,
+      "nome": "Silencer",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
+      "data": 1798757861,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
+    {
+      "id": 35,
+      "nome": "Sniper",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png",
+      "data": 1798756195,
+      "lobby": 0,
+      "lado": "temidos"
+    },
+    {
+      "id": 33,
+      "nome": "Enigma",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
+      "data": 1798749585,
+      "lobby": 0,
+      "lado": "temidos"
+    },
+    {
+      "id": 14,
+      "nome": "Pudge",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/pudge.png",
+      "data": 1798747861,
+      "lobby": 0,
+      "lado": "temidos"
+    },
+    {
+      "id": 75,
+      "nome": "Silencer",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
+      "data": 1798746015,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
     {
       "id": 35,
       "nome": "Sniper",
@@ -184,54 +232,6 @@
       "data": 1798578831,
       "lobby": 0,
       "lado": "temidos"
-    },
-    {
-      "id": 75,
-      "nome": "Silencer",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
-      "data": 1798577202,
-      "lobby": 0,
-      "lado": "temidos"
-    },
-    {
-      "id": 104,
-      "nome": "Legion Commander",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png",
-      "data": 1798561831,
-      "lobby": 12,
-      "lado": "iluminados"
-    },
-    {
-      "id": 71,
-      "nome": "Spirit Breaker",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
-      "data": 1798517545,
-      "lobby": 0,
-      "lado": "iluminados"
-    },
-    {
-      "id": 44,
-      "nome": "Phantom Assassin",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png",
-      "data": 1798515060,
-      "lobby": 0,
-      "lado": "iluminados"
-    },
-    {
-      "id": 27,
-      "nome": "Shadow Shaman",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/shadow_shaman.png",
-      "data": 1798513560,
-      "lobby": 0,
-      "lado": "temidos"
-    },
-    {
-      "id": 30,
-      "nome": "Witch Doctor",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/witch_doctor.png",
-      "data": 1798511660,
-      "lobby": 0,
-      "lado": "temidos"
     }
   ],
   "herois": [
@@ -239,8 +239,8 @@
       "id": 75,
       "nome": "Silencer",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
-      "partidas": 71,
-      "percentual": 14.2
+      "partidas": 72,
+      "percentual": 14.4
     },
     {
       "id": 35,
@@ -253,36 +253,36 @@
       "id": 71,
       "nome": "Spirit Breaker",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
-      "partidas": 56,
-      "percentual": 11.2
+      "partidas": 57,
+      "percentual": 11.4
     },
     {
       "id": 6,
       "nome": "Drow Ranger",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png",
-      "partidas": 47,
-      "percentual": 9.4
+      "partidas": 46,
+      "percentual": 9.2
     },
     {
       "id": 33,
       "nome": "Enigma",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
-      "partidas": 40,
-      "percentual": 8
+      "partidas": 39,
+      "percentual": 7.8
     },
     {
       "id": 5,
       "nome": "Crystal Maiden",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
-      "partidas": 39,
-      "percentual": 7.8
+      "partidas": 38,
+      "percentual": 7.6
     }
   ],
   "companheiros": [
     {
       "nome": "® DanielTzz",
       "foto": "https://avatars.steamstatic.com/9e2a78b69ed86cb99efadfff667406729f1b9d4c_medium.jpg",
-      "partidas": 170,
+      "partidas": 176,
       "heroiFavorito": {
         "id": 25,
         "nome": "Lina",
