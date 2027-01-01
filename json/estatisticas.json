@@ -8,20 +8,20 @@
   "criadaEm": "20/08/2013",
   "status": {
     "estado": "jogando",
-    "jogo": "Dota 2",
-    "jogoId": 570
+    "jogo": "Bongo Cat",
+    "jogoId": 3419430
   },
   "totalAnalisadas": 500,
-  "primeiraData": 1790374282,
-  "ultimaData": 1798774015,
+  "primeiraData": 1790378469,
+  "ultimaData": 1798819328,
   "heroisDiferentes": 38,
-  "companheirosDiferentes": 442,
-  "adversariosDiferentes": 854,
+  "companheirosDiferentes": 440,
+  "adversariosDiferentes": 853,
   "classificadas": 0,
   "naoClassificadas": 500,
   "iluminados": 287,
   "temidos": 213,
-  "partidasPorDia": 6.4,
+  "partidasPorDia": 6.3,
   "diaMaisJogado": {
     "dia": "sábado",
     "partidas": 99
@@ -67,12 +67,20 @@
     "partidas": 6
   },
   "heroiMomento": {
-    "id": 71,
-    "nome": "Spirit Breaker",
-    "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
-    "partidas": 3
+    "id": 104,
+    "nome": "Legion Commander",
+    "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png",
+    "partidas": 4
   },
   "ultimas": [
+    {
+      "id": 104,
+      "nome": "Legion Commander",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png",
+      "data": 1798819328,
+      "lobby": 12,
+      "lado": "iluminados"
+    },
     {
       "id": 44,
       "nome": "Phantom Assassin",
@@ -224,14 +232,6 @@
       "data": 1798595190,
       "lobby": 0,
       "lado": "iluminados"
-    },
-    {
-      "id": 6,
-      "nome": "Drow Ranger",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png",
-      "data": 1798593776,
-      "lobby": 0,
-      "lado": "iluminados"
     }
   ],
   "herois": [
@@ -246,8 +246,8 @@
       "id": 35,
       "nome": "Sniper",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png",
-      "partidas": 64,
-      "percentual": 12.8
+      "partidas": 63,
+      "percentual": 12.6
     },
     {
       "id": 71,
@@ -293,7 +293,7 @@
     {
       "nome": "vovo dota",
       "foto": "https://avatars.steamstatic.com/6ba3365fff6bc0ddc4543cea85f6768567bc4458_medium.jpg",
-      "partidas": 53,
+      "partidas": 52,
       "heroiFavorito": {
         "id": 40,
         "nome": "Venomancer",
