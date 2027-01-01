@@ -7,20 +7,20 @@
   "contaCriada": 1377006144,
   "criadaEm": "20/08/2013",
   "status": {
-    "estado": "jogando",
-    "jogo": "Dota 2",
-    "jogoId": 570
+    "estado": "offline",
+    "jogo": null,
+    "jogoId": null
   },
   "totalAnalisadas": 500,
-  "primeiraData": 1790356047,
-  "ultimaData": 1798759455,
+  "primeiraData": 1790374282,
+  "ultimaData": 1798774015,
   "heroisDiferentes": 38,
-  "companheirosDiferentes": 444,
-  "adversariosDiferentes": 856,
+  "companheirosDiferentes": 442,
+  "adversariosDiferentes": 855,
   "classificadas": 0,
   "naoClassificadas": 500,
-  "iluminados": 284,
-  "temidos": 216,
+  "iluminados": 287,
+  "temidos": 213,
   "partidasPorDia": 6.4,
   "diaMaisJogado": {
     "dia": "sábado",
@@ -41,11 +41,11 @@
     },
     {
       "dia": "quinta",
-      "partidas": 65
+      "partidas": 68
     },
     {
       "dia": "sexta",
-      "partidas": 64
+      "partidas": 61
     },
     {
       "dia": "sábado",
@@ -70,9 +70,33 @@
     "id": 71,
     "nome": "Spirit Breaker",
     "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
-    "partidas": 4
+    "partidas": 3
   },
   "ultimas": [
+    {
+      "id": 44,
+      "nome": "Phantom Assassin",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png",
+      "data": 1798774015,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
+    {
+      "id": 33,
+      "nome": "Enigma",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
+      "data": 1798763060,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
+    {
+      "id": 30,
+      "nome": "Witch Doctor",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/witch_doctor.png",
+      "data": 1798761170,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
     {
       "id": 71,
       "nome": "Spirit Breaker",
@@ -208,30 +232,6 @@
       "data": 1798593776,
       "lobby": 0,
       "lado": "iluminados"
-    },
-    {
-      "id": 75,
-      "nome": "Silencer",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
-      "data": 1798591405,
-      "lobby": 0,
-      "lado": "temidos"
-    },
-    {
-      "id": 33,
-      "nome": "Enigma",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png",
-      "data": 1798580351,
-      "lobby": 0,
-      "lado": "temidos"
-    },
-    {
-      "id": 71,
-      "nome": "Spirit Breaker",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
-      "data": 1798578831,
-      "lobby": 0,
-      "lado": "temidos"
     }
   ],
   "herois": [
@@ -246,8 +246,8 @@
       "id": 35,
       "nome": "Sniper",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png",
-      "partidas": 65,
-      "percentual": 13
+      "partidas": 64,
+      "percentual": 12.8
     },
     {
       "id": 71,
@@ -282,18 +282,18 @@
     {
       "nome": "® DanielTzz",
       "foto": "https://avatars.steamstatic.com/9e2a78b69ed86cb99efadfff667406729f1b9d4c_medium.jpg",
-      "partidas": 176,
+      "partidas": 179,
       "heroiFavorito": {
-        "id": 25,
-        "nome": "Lina",
-        "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png",
+        "id": 11,
+        "nome": "Shadow Fiend",
+        "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png",
         "partidas": 35
       }
     },
     {
       "nome": "vovo dota",
       "foto": "https://avatars.steamstatic.com/6ba3365fff6bc0ddc4543cea85f6768567bc4458_medium.jpg",
-      "partidas": 55,
+      "partidas": 53,
       "heroiFavorito": {
         "id": 40,
         "nome": "Venomancer",
@@ -304,7 +304,7 @@
     {
       "nome": "Bayer",
       "foto": "https://avatars.steamstatic.com/6e7e6ad61468290f5149097624e3dd867158b03f_medium.jpg",
-      "partidas": 42,
+      "partidas": 43,
       "heroiFavorito": {
         "id": 56,
         "nome": "Clinkz",
@@ -358,11 +358,6 @@
       "partidas": 3
     },
     {
-      "nome": "TT",
-      "foto": "https://avatars.steamstatic.com/96e8bf015032cb9cbcd73a2dc2931a974aa1eb3c_medium.jpg",
-      "partidas": 3
-    },
-    {
       "nome": "Rubens Winchester",
       "foto": "https://avatars.steamstatic.com/17e1226542b107abafc00ba28494834ff9d5a4a8_medium.jpg",
       "partidas": 3
@@ -375,6 +370,11 @@
     {
       "nome": "Queck",
       "foto": "https://avatars.steamstatic.com/d93fe5f95080bf03b4d81c7ae59163a157e51835_medium.jpg",
+      "partidas": 3
+    },
+    {
+      "nome": "♥Dopamina - WING",
+      "foto": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "partidas": 3
     }
   ]
