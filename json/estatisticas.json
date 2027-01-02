@@ -7,24 +7,24 @@
   "contaCriada": 1377006144,
   "criadaEm": "20/08/2013",
   "status": {
-    "estado": "jogando",
-    "jogo": "Bongo Cat",
-    "jogoId": 3419430
+    "estado": "offline",
+    "jogo": null,
+    "jogoId": null
   },
   "totalAnalisadas": 500,
-  "primeiraData": 1790378469,
-  "ultimaData": 1798819328,
+  "primeiraData": 1790442785,
+  "ultimaData": 1798846146,
   "heroisDiferentes": 38,
-  "companheirosDiferentes": 440,
-  "adversariosDiferentes": 853,
+  "companheirosDiferentes": 438,
+  "adversariosDiferentes": 859,
   "classificadas": 0,
   "naoClassificadas": 500,
   "iluminados": 287,
   "temidos": 213,
-  "partidasPorDia": 6.3,
+  "partidasPorDia": 6.4,
   "diaMaisJogado": {
     "dia": "sábado",
-    "partidas": 99
+    "partidas": 98
   },
   "diasSemana": [
     {
@@ -45,11 +45,11 @@
     },
     {
       "dia": "sexta",
-      "partidas": 61
+      "partidas": 62
     },
     {
       "dia": "sábado",
-      "partidas": 99
+      "partidas": 98
     },
     {
       "dia": "domingo",
@@ -73,6 +73,22 @@
     "partidas": 4
   },
   "ultimas": [
+    {
+      "id": 14,
+      "nome": "Pudge",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/pudge.png",
+      "data": 1798846146,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
+    {
+      "id": 96,
+      "nome": "Centaur Warrunner",
+      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/centaur.png",
+      "data": 1798843972,
+      "lobby": 0,
+      "lado": "iluminados"
+    },
     {
       "id": 104,
       "nome": "Legion Commander",
@@ -216,22 +232,6 @@
       "data": 1798599315,
       "lobby": 12,
       "lado": "iluminados"
-    },
-    {
-      "id": 75,
-      "nome": "Silencer",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
-      "data": 1798596646,
-      "lobby": 0,
-      "lado": "temidos"
-    },
-    {
-      "id": 6,
-      "nome": "Drow Ranger",
-      "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png",
-      "data": 1798595190,
-      "lobby": 0,
-      "lado": "iluminados"
     }
   ],
   "herois": [
@@ -239,15 +239,15 @@
       "id": 75,
       "nome": "Silencer",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png",
-      "partidas": 72,
-      "percentual": 14.4
+      "partidas": 71,
+      "percentual": 14.2
     },
     {
       "id": 35,
       "nome": "Sniper",
       "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png",
-      "partidas": 63,
-      "percentual": 12.6
+      "partidas": 62,
+      "percentual": 12.4
     },
     {
       "id": 71,
@@ -293,11 +293,11 @@
     {
       "nome": "vovo dota",
       "foto": "https://avatars.steamstatic.com/6ba3365fff6bc0ddc4543cea85f6768567bc4458_medium.jpg",
-      "partidas": 52,
+      "partidas": 53,
       "heroiFavorito": {
-        "id": 40,
-        "nome": "Venomancer",
-        "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png",
+        "id": 25,
+        "nome": "Lina",
+        "icone": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png",
         "partidas": 6
       }
     },
@@ -353,6 +353,11 @@
       "partidas": 4
     },
     {
+      "nome": "❦ Pitty",
+      "foto": "https://avatars.steamstatic.com/2209033abc5c82e46ebe67e49270cc5a51e8f82d_medium.jpg",
+      "partidas": 3
+    },
+    {
       "nome": "Jesus.",
       "foto": "https://avatars.steamstatic.com/00eb9c8c5b0cf656b72f18c2461323cc8996c7d0_medium.jpg",
       "partidas": 3
@@ -370,11 +375,6 @@
     {
       "nome": "Queck",
       "foto": "https://avatars.steamstatic.com/d93fe5f95080bf03b4d81c7ae59163a157e51835_medium.jpg",
-      "partidas": 3
-    },
-    {
-      "nome": "♥Dopamina - WING",
-      "foto": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "partidas": 3
     }
   ]
